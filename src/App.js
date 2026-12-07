@@ -1,3 +1,5 @@
+import FriendsList from "./components/FriendsList";
+
 const initialFriends = [
   {
     id: 118836,
@@ -20,7 +22,13 @@ const initialFriends = [
 ];
 
 const App = () => {
-  return <div>App</div>;
+  return (
+    <div className="app">
+      <div className="sidebar">
+        <FriendsList initialFriends={initialFriends} />
+      </div>
+    </div>
+  );
 };
 
 export default App;
