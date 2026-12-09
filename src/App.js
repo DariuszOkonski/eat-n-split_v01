@@ -35,6 +35,7 @@ const App = () => {
 
   const handleAddFriend = (friend) => {
     setFriends((friends) => [...friends, friend]);
+    setShowAddFriend(false);
   };
 
   return (
