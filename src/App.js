@@ -1,3 +1,4 @@
+import FormAddFriend from "./components/FormAddFriend";
 import FriendsList from "./components/FriendsList";
 
 const initialFriends = [
@@ -26,6 +27,8 @@ const App = () => {
     <div className="app">
       <div className="sidebar">
         <FriendsList initialFriends={initialFriends} />
+
+        <FormAddFriend />
       </div>
     </div>
   );
