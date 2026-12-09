@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Button from "./Button";
 
-const FormAddFriend = () => {
+const FormAddFriend = ({ onAddFriend }) => {
   const [name, setName] = useState("");
   const [image, setImage] = useState("https://i.pravatar.cc/48");
 
@@ -21,7 +21,7 @@ const FormAddFriend = () => {
       id,
     };
 
-    console.log(newFriend);
+    onAddFriend(newFriend);
 
     setName("");
     setImage("https://i.pravatar.cc/48");
